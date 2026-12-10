@@ -83,7 +83,7 @@
     "oxlint": "1.95.0",
     "oxlint-tsgolint": "7.0.2008",
     "pixelmatch": "8.0.0",
-    "playwright": "1.65.1",
+    "playwright": "1.66.0",
     "pngjs": "7.0.0",
     "publint": "0.3.25",
     "rollup-plugin-visualizer": "7.3.0",
